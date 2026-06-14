@@ -1,0 +1,6 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: enterprise-wiki-rag
+spec:
+  replicas: 1
